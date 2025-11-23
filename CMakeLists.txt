@@ -1,5 +1,5 @@
 # cmake version
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 3.5)#从3.10改成3.5
 
 # c++11
 set(CMAKE_CXX_STANDARD 11)
